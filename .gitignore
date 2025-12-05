@@ -1,0 +1,19 @@
+# Directories and build artifacts
+certs/
+config.json
+aws-iot-device-sdk-cpp-v2/
+build/
+*.o
+*.so
+*.a
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
